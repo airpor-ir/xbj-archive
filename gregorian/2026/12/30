@@ -1,0 +1,73 @@
+{
+  "arrivals": {
+    "ATS6184": {
+      "flight_number": "ATS6184",
+      "airline": {
+        "en": "Atlas Air",
+        "fa": "اطلس ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T16:45:00",
+      "estimated": null,
+      "actual": "2026-12-30T16:10:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "نشست16:10 | پایان دریافت بار"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-30T20:45:03+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  },
+  "departures": {
+    "ATS6185": {
+      "flight_number": "ATS6185",
+      "airline": {
+        "en": "Atlas Air",
+        "fa": "اطلس ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T17:30:00",
+      "estimated": null,
+      "actual": "2026-12-30T16:50:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "پروازکرد16:50"
+      },
+      "gate": null,
+      "check_in_text": "1",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-30T20:45:03+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
