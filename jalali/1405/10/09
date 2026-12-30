@@ -30,8 +30,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:45:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:25:52+03:30",
       "history": []
     }
   },
@@ -65,8 +65,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:45:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:25:52+03:30",
       "history": []
     }
   }
