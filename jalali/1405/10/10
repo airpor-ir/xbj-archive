@@ -12,7 +12,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T08:55:00",
-      "estimated": null,
+      "estimated": "2026-12-31T08:50:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -29,7 +29,17 @@
       "first_seen": "2026-12-30T20:45:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:02:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T08:50:00"
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
