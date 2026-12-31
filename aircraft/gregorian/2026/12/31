@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "IRA3458": {
+      "flight_number": "IRA3458",
+      "registration": "EP-CFR",
+      "type": null,
+      "icao24": "730cd2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRA3459": {
+      "flight_number": "IRA3459",
+      "registration": "EP-CFR",
+      "type": null,
+      "icao24": "730cd2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

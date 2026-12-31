@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "ATS6184": {
+      "flight_number": "ATS6184",
+      "registration": "EP-SAU",
+      "type": null,
+      "icao24": "734c35",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "ATS6185": {
+      "flight_number": "ATS6185",
+      "registration": "EP-SAU",
+      "type": null,
+      "icao24": "734c35",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
