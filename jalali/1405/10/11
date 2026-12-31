@@ -32,5 +32,39 @@
       "history": []
     }
   },
-  "departures": {}
+  "departures": {
+    "PYA2366": {
+      "flight_number": "PYA2366",
+      "airline": {
+        "en": "Pouya Air",
+        "fa": "پويا"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T15:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "EMB145",
+      "first_seen": "2026-12-31T21:02:10+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
 }
