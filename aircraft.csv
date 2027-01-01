@@ -1,0 +1,5 @@
+direction,id,date,flight_number,registration,aircraft_type,icao24,tracked_from,tracked_to,sources
+arrivals,ATS6184,2026-12-30,ATS6184,EP-SAU,,734c35,,,board THR
+departures,ATS6185,2026-12-30,ATS6185,EP-SAU,,734c35,,,board THR
+arrivals,IRA3458,2026-12-31,IRA3458,EP-CFR,,730cd2,,,board THR
+departures,IRA3459,2026-12-31,IRA3459,EP-CFR,,730cd2,,,board THR
