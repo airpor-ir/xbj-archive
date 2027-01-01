@@ -30,8 +30,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T20:11:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T21:53:26+03:30",
+      "gone_at": "2027-01-02T00:43:34+03:30",
       "history": [
         {
           "at": "2027-01-01T14:03:29+03:30",
@@ -159,8 +159,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2027-01-01T00:23:07+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T21:53:26+03:30",
+      "gone_at": "2027-01-02T00:43:34+03:30",
       "history": [
         {
           "at": "2027-01-01T19:13:34+03:30",
@@ -256,8 +256,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T21:02:10+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T21:53:26+03:30",
+      "gone_at": "2027-01-02T00:43:34+03:30",
       "history": [
         {
           "at": "2027-01-01T14:03:29+03:30",
@@ -381,8 +381,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2027-01-01T00:51:57+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T21:53:26+03:30",
+      "gone_at": "2027-01-02T00:43:34+03:30",
       "history": [
         {
           "at": "2027-01-01T18:43:28+03:30",
